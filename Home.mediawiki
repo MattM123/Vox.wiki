@@ -4,10 +4,10 @@ Vox is a hobby passion project of mine. I started it back in 2022 because at the
 
 == Stack ==
 
-Main language: C#
-Graphics API: OpenGL
-Shading Language: GLSL
-Procedural Noise Algorithm: Simplex (via KdotJPGs' [https://github.com/KdotJPG/OpenSimplex2/blob/master/csharp/OpenSimplex2.cs OpenSimplex2]
-Graphics API Wrapper: [https://opentk.net/index.html#opentk OpenTK]
-UI/UX: [https://github.com/ImGuiNET/ImGui.NET ImGUI.NET]
+* Main language: C#
+* Graphics API: OpenGL
+* Shading Language: GLSL
+* Procedural Noise Algorithm: Simplex (via KdotJPGs' [https://github.com/KdotJPG/OpenSimplex2/blob/master/csharp/OpenSimplex2.cs OpenSimplex2]
+* Graphics API Wrapper: [https://opentk.net/index.html#opentk OpenTK]
+* UI/UX: [https://github.com/ImGuiNET/ImGui.NET ImGUI.NET]
 
