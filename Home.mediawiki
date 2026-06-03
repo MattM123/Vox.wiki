@@ -12,3 +12,8 @@ Vox is a hobby passion project of mine. I started it back in 2022 because at the
 * UI/UX: [https://github.com/ImGuiNET/ImGui.NET ImGUI.NET]
 
 == Images ==
+
+=== Colored Lighting ===
+<img width="1849" height="967" alt="image" src="https://github.com/user-attachments/assets/8f29ccef-3c9d-44c2-8db1-2f9590c9723c" />
+
+
