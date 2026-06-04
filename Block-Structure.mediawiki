@@ -116,7 +116,33 @@ If we go one level higher, we can actually start defining the blocks. Here are <
 
 </table>
 
+The keywords here mentioned, such as <code>grass_full</code> and <code>dirt</code> map directly to Enum value names, <code>Texture.GRASS_FULL</code> and <code>Texture.DIRT</code>
+
+== Block Textures ==
+
+These Enum values are then mapped directly to texture layer integers that are used by the rendering pipeline. The texture layer mapping provides a consistent reference for the <code>BlockFaceInstances</code>'s to use prior to being uploaded to the SSBO.
+
+A texture atlas is read from file in order to load the textures themselves.
+
+<img width="703" height="101" alt="image" src="https://github.com/user-attachments/assets/95ed7b05-5b8a-488c-a205-64b40bbf04ef" />
+
+
 == The Block Face ==
 
 
 This game uses instanced rendering for block faces in order to create a high amount of objects while using relatively few resources. Each block face uses 32 bytes of memory to store its properties such as position, texture details, lighting, etc.
+
+Each Block Face Instance contains these properties for rendering:
+* <u>12 Byte Vector3 <code>facePosition</code></u>
+** The face position is automatically offset during the mesh generation process so this will be the same for all faces of the block
+* <u>4 Byte Integer <code>faceDirection</code></u>
+** ex. <code>Face.NORTH</code>, <code>Face.SOUTH</code>, <code>Face.EAST</code>, etc
+* <u>4 Byte Integer <code>textureLayer</code></u>
+* <u>4 Byte Integer <code>index</code></u>
+** This is the index of the instance within the SSBO, used as a reference to update the specific instance
+* <u> 2 Byte Unsigned Short <code>lighting</code></u>
+** This is the bitpacked RGB lighting value the fragment shader will unpack and use for rendering
+* <u>2 Byte Unsigned Short padding</u>
+* <u>4 Byte Integer padding</u>
+
+TODO: emissive lighting 
