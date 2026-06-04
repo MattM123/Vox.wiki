@@ -1,0 +1,122 @@
+== Block Model ==
+
+Each different block has a JSON model file that defines the properties of that block and a block models parent model will define the texturing to use. All blocks inherit <code>cube.json</code> which simply defines the model space and cardinal direction placeholder values for each side of the block.
+
+  {
+      "parent": "",
+      "elements": [
+          {
+              "from": [ 0, 0, 0 ],
+              "to": [ 1, 1, 1 ],
+              "faces": {
+                  "down": {
+                      "texture": "#down",
+                      "cullface": "down"
+                  },
+                  "up": {
+                      "texture": "#up",
+                      "cullface": "up"
+                  },
+                  "north": {
+                      "texture": "#north",
+                      "cullface": "north"
+                  },
+                  "south": {
+                      "texture": "#south",
+                      "cullface": "south"
+                  },
+                  "west": {
+                      "texture": "#west",
+                      "cullface": "west"
+                  },
+                  "east": {
+                      "texture": "#east",
+                      "cullface": "east"
+                  }
+              }
+          }
+      ]
+  }
+
+
+From this master block model, sub models can be made using it as a parent. such as <code>cube_bottom_top.json</code> and <code>cube_all.json</code>.
+
+<table class="clean-table">
+<tr>
+<td>
+<pre>
+{
+    "parent": "cube",
+    "textures": {
+        "particle": "#side",
+        "down": "#bottom",
+        "up": "#top",
+        "north": "#side",
+        "east": "#side",
+        "south": "#side",
+        "west": "#side"
+    }
+}
+</pre>
+</td>
+
+<td>
+<pre>
+{
+    "parent": "cube",
+    "textures": {
+        "particle": "#all",
+        "down": "#all",
+        "up": "#all",
+        "north": "#all",
+        "east": "#all",
+        "south": "#all",
+        "west": "#all"
+    }
+}
+</pre>
+</td>
+
+</tr>
+
+</table>
+
+If we go one level higher, we can actually start defining the blocks. Here are <code>grass.json</code> and <code>dirt.json</code> using the above block models.
+
+<table class="clean-table">
+<tr>
+<td>
+<pre>
+  {
+    "parent": "cube_bottom_top",
+    "transparent": false,
+    "textures": {
+      "particle": "grass_side",
+      "side": "grass_side",
+      "top": "grass_full",
+      "bottom": "dirt"
+    }
+  }
+</pre>
+</td>
+
+<td>
+<pre>
+  {
+    "parent": "cube_all",
+    "transparent": false,
+    "textures": {
+        "all": "dirt"
+    }
+  }
+</pre>
+</td>
+
+</tr>
+
+</table>
+
+== The Block Face ==
+
+
+This game uses instanced rendering for block faces in order to create a high amount of objects while using relatively few resources. Each block face uses 32 bytes of memory to store its properties such as position, texture details, lighting, etc.
