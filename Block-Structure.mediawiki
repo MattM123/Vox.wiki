@@ -39,7 +39,7 @@ Each different block has a JSON model file that defines the properties of that b
   }
 
 
-From this master block model, sub models can be made using it as a parent. such as <code>cube_bottom_top.json</code> and <code>cube_all.json</code>.
+From this master block model, sub models can be made using it as a parent that define different block formats. such as <code>cube_bottom_top.json</code> and <code>cube_all.json</code>.
 
 <table class="clean-table">
 <tr>
