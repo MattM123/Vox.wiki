@@ -1,5 +1,4 @@
-<div style="float: right; margin: 0 1em 1em 2em; width: 40%">__TOC__</div>
-
+__NOTOC__
 == Overview ==
 
 Vox is a hobby passion project of mine. I started it back in 2022 because at the time I was very unemployed an bored. After getting a job I still wanted to work on it and learn more about voxel game development so here we are.
