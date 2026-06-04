@@ -120,7 +120,7 @@ The keywords here mentioned, such as <code>grass_full</code> and <code>dirt</cod
 
 == Block Textures ==
 
-These Enum values are then mapped directly to texture layer integers that are used by the rendering pipeline. The texture layer mapping provides a consistent reference for the <code>BlockFaceInstances</code>'s to use prior to being uploaded to the SSBO.
+These Enum values are then mapped internally to texture layer integers (of not necessarily the same value) that are used by the rendering pipeline. The texture layer mapping provides a consistent reference for the <code>BlockFaceInstances</code>'s to use prior to being uploaded to the SSBO.
 
 A texture atlas is read from file in order to load the textures themselves.
 
