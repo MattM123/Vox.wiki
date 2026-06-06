@@ -144,21 +144,21 @@ Each Block Face Instance contains these properties for rendering:
 {| class="wikitable"
 |+ Caption text
 |-
-!   Size   !! Data Type !! Name !! Notes
+! Size (in bytes) !! Data Type !! Name !! Notes
 |-
-| 12 Bytes || Vector3 || facePosition || The face position is automatically offset during the mesh generation process so this will be the same for all faces of the block
+| 12 || Vector3 || facePosition || The face position is automatically offset during the mesh generation process so this will be the same for all faces of the block
 |-
-| 4 Bytes || Integer || faceDirection ||  ex. <code>Face.NORTH</code>, <code>Face.SOUTH</code>, <code>Face.EAST</code>, etc
+| 4 || Integer || faceDirection ||  ex. <code>Face.NORTH</code>, <code>Face.SOUTH</code>, <code>Face.EAST</code>, etc
 |-
-| 4 Bytes || Integer || textureLayer || 
+| 4 || Integer || textureLayer || 
 |-
-| 4 Bytes || Integer || index || This is the index of the instance within the SSBO, used as a reference to update the specific instance
+| 4 || Integer || index || This is the index of the instance within the SSBO, used as a reference to update the specific instance
 |-
-| 2 Bytes || Unsigned Short || lighting || This is the bitpacked RGB lighting value the fragment shader will unpack and use for rendering
+| 2 || Unsigned Short || lighting || This is the bitpacked RGB lighting value the fragment shader will unpack and use for rendering
 |-
-| 2 Byte || Unsigned Short || padding || Padding for memory alignment
+| 2 || Unsigned Short || padding || Padding for memory alignment
 |-
-| 4 Bytes || Integer || padding || Padding for memory alignment
+| 4 || Integer || padding || Padding for memory alignment
 |}
 
 == The Final Product ==
