@@ -1,7 +1,9 @@
 __NOTOC__
 == Block Model ==
 
-Each different block type has a JSON model file that defines the textures of that block. Block models inherit parent models through the <code>parent</code> key. All block models inherit from <code>cube.json</code> as the parent model which simply defines the model space and cardinal direction placeholder values for each side of the block. <code>cube.json</code> itself does not have any parent defined since it is the root model
+Each different block type has a JSON model file that defines the textures of that block. Block models inherit parent models through the <code>parent</code> key. All block models inherit from <code>cube.json</code> as the parent model which simply defines the model space and cardinal direction placeholder values for each side of the block. <code>cube.json</code> itself does not have any parent defined since it is the root model.
+
+Note: Values with a <code>#</code> in front of them, seen in the root and intermediate model files are simply placeholder textures that eventually are resolved into textures.
 
 
   {
