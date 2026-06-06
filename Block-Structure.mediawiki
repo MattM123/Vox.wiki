@@ -145,4 +145,4 @@ Each Block Face Instance contains these properties for rendering:
 * <u>2 Byte Unsigned Short padding</u>
 * <u>4 Byte Integer padding</u>
 
-TODO: emissive lighting 
+<img width="240" height="240" alt="0606" src="https://github.com/user-attachments/assets/8019a755-afae-4842-8ddf-293569802778" />
