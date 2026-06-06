@@ -145,4 +145,6 @@ Each Block Face Instance contains these properties for rendering:
 * <u>2 Byte Unsigned Short padding</u>
 * <u>4 Byte Integer padding</u>
 
+== The Final Product ==
+After combining everything, you get something like this:
 <img width="240" height="240" alt="0606-enhanced (1)" src="https://github.com/user-attachments/assets/3841ccc3-9643-4c03-a992-aa44337bc498" />
