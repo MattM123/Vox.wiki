@@ -140,30 +140,26 @@ A texture atlas is read from file in order to load the textures themselves.
 
 This game uses instanced rendering for block faces in order to create a high amount of objects while using relatively few resources. Each block face uses 32 bytes of memory to store its properties such as position, texture details, lighting, etc.
 
+Each Block Face Instance contains these properties for rendering:
 {| class="wikitable"
 |+ Caption text
 |-
-! Size !! Data Type !! Notes
+! Size !! Data Type !! Name !! Notes
 |-
-| 12 Bytes || Vector3 || The face position is automatically offset during the mesh generation process so this will be the same for all faces of the block
+| 12 Bytes || Vector3 || facePosition || The face position is automatically offset during the mesh generation process so this will be the same for all faces of the block
 |-
-| row 2 A || row 2 B || row 2 C
+| 4 Bytes || Integer || faceDirection ||  ex. <code>Face.NORTH</code>, <code>Face.SOUTH</code>, <code>Face.EAST</code>, etc
 |-
-| row 3 A || row 3 B || row 3 C
+| 4 Bytes || Integer || textureLayer || 
+|-
+| 4 Bytes || Integer || index || This is the index of the instance within the SSBO, used as a reference to update the specific instance
+|-
+| 2 Bytes || Unsigned Short || lighting || This is the bitpacked RGB lighting value the fragment shader will unpack and use for rendering
+|-
+| 2 Byte || Unsigned Short || padding || Padding for memory alignment
+|-
+| 4 Bytes || Integer || padding || Padding for memory alignment
 |}
-
-Each Block Face Instance contains these properties for rendering:
-* <u>12 Byte Vector3 <code>facePosition</code></u>
-** The face position is automatically offset during the mesh generation process so this will be the same for all faces of the block
-* <u>4 Byte Integer <code>faceDirection</code></u>
-** ex. <code>Face.NORTH</code>, <code>Face.SOUTH</code>, <code>Face.EAST</code>, etc
-* <u>4 Byte Integer <code>textureLayer</code></u>
-* <u>4 Byte Integer <code>index</code></u>
-** This is the index of the instance within the SSBO, used as a reference to update the specific instance
-* <u> 2 Byte Unsigned Short <code>lighting</code></u>
-** This is the bitpacked RGB lighting value the fragment shader will unpack and use for rendering
-* <u>2 Byte Unsigned Short padding</u>
-* <u>4 Byte Integer padding</u>
 
 == The Final Product ==
 After combining everything, you get something like this:
