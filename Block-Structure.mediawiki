@@ -122,7 +122,7 @@ If we go one level higher, we can actually start defining the <code>BlockTyp</co
 
 The keywords here mentioned in these <code>BlockType</code> models, such as <code>grass_full</code> and <code>dirt</code> map directly to Enum value names, <code>Texture.GRASS_FULL</code> and <code>Texture.DIRT</code> while the model itself is mapped to a <code>BlockType</code> enum. 
 
-This diagram shows the model inheritance hierarchy:
+This diagram shows the model inheritance hierarchy explained above:
 
 <img width="298" height="400" alt="image" src="https://github.com/user-attachments/assets/383a5498-df54-4d04-8cf9-efcb1566725b" />
 
