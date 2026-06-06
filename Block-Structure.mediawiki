@@ -144,7 +144,7 @@ Each Block Face Instance contains these properties for rendering:
 {| class="wikitable"
 |+ Caption text
 |-
-! Size !! Data Type !! Name !! Notes
+!   Size   !! Data Type !! Name !! Notes
 |-
 | 12 Bytes || Vector3 || facePosition || The face position is automatically offset during the mesh generation process so this will be the same for all faces of the block
 |-
