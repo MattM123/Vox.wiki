@@ -122,7 +122,8 @@ If we go one level higher, we can actually start defining the <code>BlockTyp</co
 
 The keywords here mentioned in these <code>BlockType</code> models, such as <code>grass_full</code> and <code>dirt</code> map directly to Enum value names, <code>Texture.GRASS_FULL</code> and <code>Texture.DIRT</code> while the model itself is mapped to a <code>BlockType</code> enum.
 
-<img width="239" height="308" alt="image" src="https://github.com/user-attachments/assets/96a8967f-d00b-4085-838b-b40f00cb2d36" />
+<img width="298" height="400" alt="image" src="https://github.com/user-attachments/assets/383a5498-df54-4d04-8cf9-efcb1566725b" />
+
 
 
 == Block Textures ==
@@ -138,6 +139,18 @@ A texture atlas is read from file in order to load the textures themselves.
 
 
 This game uses instanced rendering for block faces in order to create a high amount of objects while using relatively few resources. Each block face uses 32 bytes of memory to store its properties such as position, texture details, lighting, etc.
+
+{| class="wikitable"
+|+ Caption text
+|-
+! Size !! Data Type !! Notes
+|-
+| 12 Bytes || Vector3 || The face position is automatically offset during the mesh generation process so this will be the same for all faces of the block
+|-
+| row 2 A || row 2 B || row 2 C
+|-
+| row 3 A || row 3 B || row 3 C
+|}
 
 Each Block Face Instance contains these properties for rendering:
 * <u>12 Byte Vector3 <code>facePosition</code></u>
