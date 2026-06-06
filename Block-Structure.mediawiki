@@ -1,3 +1,4 @@
+__NOTOC__
 == Block Model ==
 
 Each different block has a JSON model file that defines the properties of that block and a block models parent model will define the texturing to use. All blocks inherit <code>cube.json</code> which simply defines the model space and cardinal direction placeholder values for each side of the block.
@@ -147,4 +148,5 @@ Each Block Face Instance contains these properties for rendering:
 
 == The Final Product ==
 After combining everything, you get something like this:
+
 <img width="240" height="240" alt="0606-enhanced (1)" src="https://github.com/user-attachments/assets/3841ccc3-9643-4c03-a992-aa44337bc498" />
