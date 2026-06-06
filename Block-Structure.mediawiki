@@ -150,7 +150,7 @@ This game uses instanced rendering for block faces in order to create a high amo
 |-
 | 4 || Integer || faceDirection ||  ex. <code>Face.NORTH</code>, <code>Face.SOUTH</code>, <code>Face.EAST</code>, etc
 |-
-| 4 || Integer || textureLayer || 
+| 4 || Integer || textureLayer || Indicates which texture to use for the block face
 |-
 | 4 || Integer || index || This is the index of the instance within the SSBO, used as a reference to update the specific instance
 |-
