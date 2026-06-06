@@ -1,7 +1,8 @@
 __NOTOC__
 == Block Model ==
 
-Each different block has a JSON model file that defines the properties of that block and a block models parent model will define the texturing to use. All blocks inherit <code>cube.json</code> which simply defines the model space and cardinal direction placeholder values for each side of the block.
+Each different block type has a JSON model file that defines the textures of that block. Block models inherit parent models through the <code>parent</code> key. All block models inherit from <code>cube.json</code> as the parent model which simply defines the model space and cardinal direction placeholder values for each side of the block. <code>cube.json</code> itself does not have any parent defined since it is the root model
+
 
   {
       "parent": "",
@@ -40,7 +41,7 @@ Each different block has a JSON model file that defines the properties of that b
   }
 
 
-From this master block model, sub models can be made using it as a parent that define different block formats. such as <code>cube_bottom_top.json</code> and <code>cube_all.json</code>.
+From this master block model, intermediate type models can be made using it as a parent that define different block formats. such as <code>cube_bottom_top.json</code> and <code>cube_all.json</code>.
 
 <table class="clean-table">
 <tr>
@@ -82,7 +83,7 @@ From this master block model, sub models can be made using it as a parent that d
 
 </table>
 
-If we go one level higher, we can actually start defining the blocks. Here are <code>grass.json</code> and <code>dirt.json</code> using the above block models.
+If we go one level higher, we can actually start defining the <code>BlockTyp</code> models. Here are <code>grass.json</code> and <code>dirt.json</code> using the above intermediate type models.
 
 <table class="clean-table">
 <tr>
@@ -117,7 +118,10 @@ If we go one level higher, we can actually start defining the blocks. Here are <
 
 </table>
 
-The keywords here mentioned, such as <code>grass_full</code> and <code>dirt</code> map directly to Enum value names, <code>Texture.GRASS_FULL</code> and <code>Texture.DIRT</code>
+The keywords here mentioned in these <code>BlockType</code> models, such as <code>grass_full</code> and <code>dirt</code> map directly to Enum value names, <code>Texture.GRASS_FULL</code> and <code>Texture.DIRT</code> while the model itself is mapped to a <code>BlockType</code> enum.
+
+<img width="239" height="308" alt="image" src="https://github.com/user-attachments/assets/96a8967f-d00b-4085-838b-b40f00cb2d36" />
+
 
 == Block Textures ==
 
