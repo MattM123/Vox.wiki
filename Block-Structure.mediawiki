@@ -85,7 +85,7 @@ From this master block model, intermediate type models can be made using it as a
 
 </table>
 
-If we go one level higher, we can actually start defining the <code>BlockTyp</code> models. Here are <code>grass.json</code> and <code>dirt.json</code> using the above intermediate type models.
+If we go one level higher, we can actually start defining the <code>BlockType</code> models. Here are <code>grass.json</code> and <code>dirt.json</code> using the above intermediate type models.
 
 <table class="clean-table">
 <tr>
