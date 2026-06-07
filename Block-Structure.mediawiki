@@ -130,7 +130,7 @@ This diagram shows the model inheritance hierarchy explained above:
 
 == Block Textures ==
 
-These Enum values are then mapped internally to texture layer integers (of not necessarily the same value) that are used by the rendering pipeline. The texture layer mapping provides a consistent reference for the <code>BlockFaceInstances</code>'s to use prior to being uploaded to the SSBO.
+The texture Enum values are then mapped internally to texture layer integers (of not necessarily the same value) that are used by the rendering pipeline. The texture layer mapping provides a consistent reference for the <code>BlockFaceInstances</code>'s to use prior to being uploaded to the SSBO.
 
 A texture atlas is read from file in order to load the textures themselves.
 
