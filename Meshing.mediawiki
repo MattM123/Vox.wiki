@@ -5,9 +5,9 @@ Each value in a chunks height map represents the Y value for a specific X and Z 
 == Height Map ==
 When generating a mesh, the chunk will start as a height map. This is a two dimensional representation of a chunk, where a normal chunk size is CHUNK_BOUNDS<sup>3</sup> the height map is CHUNK_BOUNDS<sup>2</sup> where each value represents the top block of the chunk at that specific column.
 
+A simple pseudocode implementation would look something like this
 
 <pre>
-//pseudocode
 void SetMaxTerrainHeight(int x, int z) {
      height_map[X, Z] = Normalize(Simplex3D(X, Z))
 }
