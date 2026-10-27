@@ -7,8 +7,9 @@ When generating a mesh, the chunk will start as a height map. This is a two dime
 
 
 <pre>
+//pseudocode
 void SetMaxHeightAt(int x, int z) {
-     height_map[X, Z] = Simplex3D(X, Z)
+     height_map[X, Z] = Normalize(Simplex3D(X, Z))
 }
 </pre>
 
