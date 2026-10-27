@@ -10,6 +10,7 @@ When generating a mesh, the chunk will start as a height map. This is a two dime
 GetMaxHeightAt(int x, int z) {
      return height_map[X, Z] = Simplex3D(X, Z)
 }
-</pre
+</pre>
+
 
 This implementation will likely need to be added to if I want to add caves. Below a certain Y value, a different noise function could be used for cave generation, taking additional parameters for generating underground caves. For generating cliffs or overhangs on mountains, this implementation would likely not work since it assumes solid columns all the way up to the height mapped value.
