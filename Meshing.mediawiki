@@ -3,6 +3,6 @@ __NOTOC__
 Each value in a chunks height map represents the Y value for a specific X and Z coordinate pair, generated from a Simplex noise function. The noise function will take an X and a Z coordinate as input and generate a decimal value between 0 and 1 as the output. This decimal value is then normalized from a <code>[0...1]</code> range to a <code>[0...CHUNK_HEIGHT]</code> and used as the world-space Y value.
 
 == Height Mapping ==
-When generating a mesh, the chunk will start as a height map. This is a two dimensional representation of a chunk, where a normal chunk size is size is CHUNK_BOUNDS<sup>3</sup> the height map is CHUNK_BOUNDS<sup>2</sup> where each value represents the top block of the chunk at that specific column.
+When generating a mesh, the chunk will start as a height map. This is a two dimensional representation of a chunk, where a normal chunk size is CHUNK_BOUNDS<sup>3</sup> the height map is CHUNK_BOUNDS<sup>2</sup> where each value represents the top block of the chunk at that specific column.
 
 This implementation will likely need to be added to if I want to add caves. Below a certain Y value, a different noise function could be used for cave generation, taking additional parameters for generating underground caves. For generating cliffs or overhangs on mountains, this implementation would likely not work since it assumes solid columns all the way up to the height mapped value.
