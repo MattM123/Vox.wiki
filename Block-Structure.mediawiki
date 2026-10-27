@@ -137,7 +137,7 @@ A texture atlas is read from file in order to load the textures themselves.
 <img width="703" height="101" alt="image" src="https://github.com/user-attachments/assets/95ed7b05-5b8a-488c-a205-64b40bbf04ef" />
 
 
-== The Block Face ==
+== Block Faces ==
 
 
 This game uses instanced rendering for block faces in order to create a high amount of objects while using relatively few resources. Each block face uses 32 bytes of memory to store its properties such as position, texture details, lighting, etc.
