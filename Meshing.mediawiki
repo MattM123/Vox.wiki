@@ -5,7 +5,11 @@ Each value in a chunks height map represents the Y value for a specific X and Z 
 == Height Map ==
 When generating a mesh, the chunk will start as a height map. This is a two dimensional representation of a chunk, where a normal chunk size is CHUNK_BOUNDS<sup>3</sup> the height map is CHUNK_BOUNDS<sup>2</sup> where each value represents the top block of the chunk at that specific column.
 
+
 <pre>
-height_map[X, Z] = Simplex3D(X, Z)
+GetMaxHeightAt(int x, int z) {
+     return height_map[X, Z] = Simplex3D(X, Z)
+}
+</pre
 
 This implementation will likely need to be added to if I want to add caves. Below a certain Y value, a different noise function could be used for cave generation, taking additional parameters for generating underground caves. For generating cliffs or overhangs on mountains, this implementation would likely not work since it assumes solid columns all the way up to the height mapped value.
